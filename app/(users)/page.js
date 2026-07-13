@@ -1,6 +1,6 @@
 import React from "react";
-import Hero from "./components/Hero";
-import LatestProduct from "./components/LatestProduct";
+import Hero from "../components/Hero";
+import LatestProduct from "../components/LatestProduct";
 
 const page = () => {
   return (

@@ -4,7 +4,7 @@ import Link from "next/link";
 const page = () => {
   return (
     <div className="min-h-screen bg-linear-to-br from-purple-100 via-white to-blue-100 flex items-center justify-center px-4">
-      <div className="w-full max-w-md bg-white rounded-2xl shadow-2xl p-8">
+      <div className="w-full max-w-md bg-white text-black rounded-2xl shadow-2xl p-8">
         <div className="text-center mb-8">
           <h1 className="text-4xl font-bold text-gray-800">Create Account</h1>
           <p className="text-gray-500 mt-2">
@@ -65,7 +65,7 @@ const page = () => {
             type="submit"
             className="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-semibold transition duration-300 cursor-pointer"
           >
-            Create Account
+            <Link href="/login">Create Account</Link>
           </button>
         </form>
 
